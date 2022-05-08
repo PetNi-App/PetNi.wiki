@@ -1,1 +1,0 @@
-[收養心儀的寵物](https://github.com/PetNi-App/PetNi/wiki/%E6%94%B6%E9%A4%8A%E5%BF%83%E5%84%80%E7%9A%84%E5%AF%B5%E7%89%A9)
